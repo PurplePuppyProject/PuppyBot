@@ -277,6 +277,7 @@ jobs:
       packages: write # push the image
       id-token: write # sign the attestation
       attestations: write # store the attestation
+      artifact-metadata: write # record where the image is stored, for the organization's linked artifacts
     steps:
       # For the version of the program.
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
