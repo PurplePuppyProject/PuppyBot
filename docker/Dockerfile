@@ -8,7 +8,7 @@
 # distroless static: CA certificates, time zone data and a user without privileges, but no shell,
 # no package manager and no C library, which the static binary doesn't need. The digest pins the
 # image of the tag nonroot; Dependabot keeps it up to date.
-FROM gcr.io/distroless/static-debian13:nonroot@sha256:aafe993665bf6200db38a02c11a9351e782a84b6a45e7f33b6695638c88e3931
+FROM gcr.io/distroless/static-debian13:nonroot@sha256:8ce6dd87e9823c5b48dcfb2c8604714ccb351ce59607327bcc4957448da279b5
 ARG TARGETPLATFORM
 LABEL org.opencontainers.image.title="puppybot" \
       org.opencontainers.image.description="PuppyBot, a Discord bot of the Purple Puppy Project." \
